@@ -6,7 +6,7 @@ logback's libs are embedded into the fatJar via the `gradlew dist` command.
 
 ## Configuring
 
-edit logback.xml as per usual.
+edit src/main/resources/logback.xml as per usual.
 
 ## Running
 
