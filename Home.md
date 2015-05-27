@@ -1,3 +1,7 @@
-Welcome to the deblox-vertx-template wiki!
+# Deblox Vertx Template
 
-[Boot](Boot)
+This is a gradle template for vertx projects and also includes logback instead of JUL.
+
+## Features
+
+* [Boot](Boot)
