@@ -5,3 +5,4 @@ This is a gradle template for vertx projects and also includes logback instead o
 ## Features
 
 * [Boot](Boot)
+* [Logback](Logback)
