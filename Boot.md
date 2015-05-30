@@ -6,9 +6,22 @@ The Boot class takes care of starting up all the services as declared in the jso
 
 ```
 {
-  "services": ["com.deblox.PingVerticle"],
-  "com.deblox.PingVerticle": {
-    "config_item": "something"
+  "environment": "production",
+  "services": ["com.deblox.myproject.PingVerticle"],
+  "com.deblox.myproject.PingVerticle": {
+    "config": {
+      "foo": "bar",
+      "baz": {}
+    },
+    "worker": false,
+    "multiThreaded": false,
+    "isolationGroup": null,
+    "ha": false,
+    "extraClasspath": null,
+    "instances": 1,
+    "redeploy": true,
+    "redeployScanPeriod": 250,
+    "redeployGracePeriod": 1000
   }
 }
 ```
@@ -17,8 +30,4 @@ The Boot class takes care of starting up all the services as declared in the jso
 
 **services** is a _list_ of classes to start. Each _service_ should have a config item of the same name which will in turn be loaded by Boot before calling deployModule. 
 
-```java
-    for (final Object service: config.getArray("services", new JsonArray())) {
-        JsonObject serviceConfig = config.getObject(service.toString(), new JsonObject());
-        container.deployVerticle(service.toString(), serviceConfig, ...
-```
+see [https://github.com/unixunion/deblox-vertx-template/blob/master/src/main/java/com/deblox/Boot.java](Boot.java)
