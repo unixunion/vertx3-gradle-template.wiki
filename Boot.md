@@ -30,4 +30,4 @@ The Boot class takes care of starting up all the services as declared in the jso
 
 **services** is a _list_ of classes to start. Each _service_ should have a config item of the same name which will in turn be loaded by Boot before calling deployModule. 
 
-see [https://github.com/unixunion/deblox-vertx-template/blob/master/src/main/java/com/deblox/Boot.java](Boot.java)
+see [Boot.java](https://github.com/unixunion/deblox-vertx-template/blob/master/src/main/java/com/deblox/Boot.java)
